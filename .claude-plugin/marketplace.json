@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "pragmatic-testing-skill",
+  "description": "An agent skill for reviewing test value, choosing test doubles, and removing redundant tests with evidence that regression protection remains intact.",
+  "owner": {
+    "name": "Ivan Magda"
+  },
+  "plugins": [
+    {
+      "name": "pragmatic-testing",
+      "version": "1.0.0",
+      "description": "An agent skill for reviewing test value, choosing test doubles, and removing redundant tests with evidence that regression protection remains intact.",
+      "author": {
+        "name": "Ivan Magda"
+      },
+      "license": "MIT",
+      "keywords": [
+        "testing",
+        "unit-tests",
+        "regression",
+        "test-doubles",
+        "mocks",
+        "swift"
+      ],
+      "category": "development",
+      "source": "./plugin",
+      "skills": [
+        "./skills/pragmatic-testing"
+      ]
+    }
+  ]
+}
