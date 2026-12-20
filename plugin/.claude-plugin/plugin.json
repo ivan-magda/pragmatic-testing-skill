@@ -1,0 +1,22 @@
+{
+  "name": "pragmatic-testing",
+  "version": "1.0.0",
+  "description": "An agent skill for reviewing test value, choosing test doubles, and removing redundant tests with evidence that regression protection remains intact.",
+  "author": {
+    "name": "Ivan Magda"
+  },
+  "license": "MIT",
+  "keywords": [
+    "testing",
+    "unit-tests",
+    "regression",
+    "test-doubles",
+    "mocks",
+    "swift"
+  ],
+  "displayName": "Pragmatic Testing",
+  "homepage": "https://github.com/ivan-magda/pragmatic-testing-skill",
+  "repository": "https://github.com/ivan-magda/pragmatic-testing-skill",
+  "documentationUrl": "https://github.com/ivan-magda/pragmatic-testing-skill#readme",
+  "supportUrl": "https://github.com/ivan-magda/pragmatic-testing-skill/issues"
+}
